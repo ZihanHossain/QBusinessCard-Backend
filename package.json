@@ -1,0 +1,28 @@
+{
+  "name": "qbusinesscard",
+  "version": "1.0.0",
+  "description": "This app is designed to facilitate the backend of QBusinessCard",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SQ-Group/QBusinessCard-Backend.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/SQ-Group/QBusinessCard-Backend/issues"
+  },
+  "homepage": "https://github.com/SQ-Group/QBusinessCard-Backend#readme",
+  "dependencies": {
+    "@fastify/jwt": "^10.0.0",
+    "bcrypt": "^6.0.0",
+    "dotenv": "^17.2.2",
+    "@fastify/cors": "^11.0.1",
+    "fastify": "^5.3.3",
+    "fastify-plugin": "^5.0.1",
+    "mssql": "^11.0.1"
+  }
+}
